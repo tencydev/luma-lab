@@ -4,7 +4,11 @@
 
 > Every revision starts from the right assets.
 
+[下载 macOS 安装包（Apple Silicon）](https://github.com/tencydev/luma-lab/releases/download/v0.2.0/LUMA-LAB_0.2.0_aarch64.dmg) · [界面截图与功能](docs/SHOWCASE.md) · [版本说明](https://github.com/tencydev/luma-lab/releases/tag/v0.2.0)
+
 LUMA LAB 是一个面向 macOS 的桌面创作工作台。当前开发版本基于 **0.2.0**，包含项目管理、权威资产库、镜头编辑基础、只读 MCP 查询和人物替换计划服务。开发进度见 [V1 功能矩阵](V1_FEATURE_MATRIX.md)。品牌名称与 Logo 在 `src/brand.ts` 中配置。
+
+[![LUMA LAB 项目中心截图，点击查看完整界面展示](docs/screenshots/project-center.png)](docs/SHOWCASE.md)
 
 ## 当前可用
 
