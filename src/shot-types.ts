@@ -1,0 +1,10 @@
+export type ShotBinding = { attribute: string; asset_id: string; asset_version: number };
+export type ShotMask = { asset_id: string; asset_version: number };
+export type ShotObject = { object_id: string; name: string; role: string; x: number; y: number; width: number; height: number; z_index: number; bindings: ShotBinding[]; mask: ShotMask | null };
+export type ShotVersion = { version: number; base_asset_id: string; base_asset_version: number; width: number; height: number; camera_note: string; status: string; created_at: string; objects: ShotObject[] };
+export type Shot = { project_id: string; shot_id: string; code: string; title: string; current_version: number | null; base_asset_id: string | null; created_at: string; updated_at: string; versions: ShotVersion[] };
+export type ShotSummary = { shot_id: string; code: string; title: string; current_version: number | null; latest_version: number | null; version_count: number; display_version: number | null; base_asset_id: string | null; base_asset_version: number | null; width: number | null; height: number | null; status: string | null };
+export type ShotPage = { items: ShotSummary[]; total: number };
+export const shotStatuses: Record<string,string> = { DRAFT:"草稿", REVIEW:"待审核", APPROVED:"已批准", LOCKED:"已锁定", ARCHIVED:"已归档" };
+export const bindingLabels: Record<string,string> = { identity:"人物身份", face:"面部特征", hair:"发型", costume:"服装", shape:"道具形态", architecture:"场景建筑", environment:"环境空间", reference:"通用参考", mask:"整帧遮罩" };
+export const vname = (version: number) => `V${String(version).padStart(3,"0")}`;
